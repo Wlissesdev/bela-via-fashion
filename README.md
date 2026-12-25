@@ -109,3 +109,8 @@ npm run lint       # Análise estática com ESLint
 ## 📄 Licença
 
 Distribuído sob a **Licença MIT**. Veja [`LICENSE`](./LICENSE).
+
+
+## Segurança e estado atual
+
+Este projeto é uma base de interface; catálogo, carrinho, conta e checkout não estão implementados. Consulte [SECURITY.md](./SECURITY.md). O desenvolvimento local fica vinculado a 127.0.0.1 e o deploy aplica headers de segurança. Não use a demo como loja transacional.
